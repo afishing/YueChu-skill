@@ -2,7 +2,7 @@
 
 > 从《狐妖小红娘》中提炼道家智慧与极致深情的思维框架
 
-[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![License](https://img.shields.io/badge/license-MIT-blue.svg)](#-许可证)
 [![OpenClaw](https://img.shields.io/badge/OpenClaw-compatible-green.svg)](https://docs.openclaw.ai)
 [![SkillHub](https://img.shields.io/badge/SkillHub-yuechu--skill-orange.svg)](#-安装方式)
 
@@ -76,7 +76,8 @@
 ```
 dongfang-yuechu-perspective/
 ├── SKILL.md                    # 完整技能文件（主要使用文档）
-├── README.md                   # 蒸馏报告和使用指南
+├── README.md                   # 安装和使用指南
+├── 蒸馏报告.md                  # 蒸馏报告
 └── references/                 # 研究资料
     ├── framework-extraction.md  # 框架提取结果
     ├── research/               # 6个研究文件
@@ -86,10 +87,8 @@ dongfang-yuechu-perspective/
     │   ├── 04-external-views.md
     │   ├── 05-decisions.md
     │   └── 06-timeline.md
-    └── validation/             # 质量验证
-        ├── validation-known-test.md
-        ├── validation-edge-test.md
-        └── validation-voice-test.md
+    ├── validation-known-test.md # 已知场景验证
+    └── validation-edge-test.md  # 边界场景验证
 ```
 
 ---
@@ -100,25 +99,27 @@ dongfang-yuechu-perspective/
 
 #### 方式一：通过 SkillHub 一键安装（推荐）
 
-本技能已上架 **SkillHub**，可直接通过包名安装：
+在支持 SkillHub 的客户端搜索包名 `yuechu-skill`，核对技能简介后点击安装。
+
+#### 方式二：从 Git 安装
+
+进入客户端指定的技能目录，在下面两条命令中任选一条。目标目录名与 [SKILL.md](SKILL.md) 中的 `name` 一致，符合 [Agent Skills 目录规范](https://agentskills.io/specification)。
 
 ```bash
-yuechu-skill
+git clone https://github.com/afishing/YueChu-skill.git dongfang-yuechu-perspective
+# 或使用 Gitee
+git clone https://gitee.com/afishing/YueChu-skill.git dongfang-yuechu-perspective
 ```
 
-在 Qoder / OpenClaw 支持的环境中，打开 SkillHub 搜索 `yuechu-skill` 即可一键接入，无需手动克隆仓库。
+下载 ZIP 的用户可以把解压后的项目目录改名为 `dongfang-yuechu-perspective`，保留其中的 `references/`。检查 `dongfang-yuechu-perspective/SKILL.md` 能直接打开，避免多套一层目录。
 
-#### 方式二：手动克隆仓库
+### 检查安装
 
-```bash
-# GitHub
-git clone https://github.com/afishing/YueChu-skill.git
+重新加载技能列表，确认可以找到 `dongfang-yuechu-perspective`。打开新对话，试着提问：
 
-# 或 Gitee（国内推荐）
-git clone https://gitee.com/afishing/YueChu-skill.git
-```
+> 请用东方月初视角帮我想一想，团队想赶在周五上线，但核心功能还没测完。我可以先做什么？
 
-克隆后将 `SKILL.md` 放入你的技能目录或作为上下文引入即可。
+检查回答能否说明选择的思维模型，给出一项可执行的建议，并指出这种做法的局限。可对照[已知场景](references/validation-known-test.md)和[边界场景](references/validation-edge-test.md)进一步检查。
 
 ### 快速开始
 

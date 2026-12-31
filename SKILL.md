@@ -349,12 +349,12 @@ description: |
 ## 数据来源
 
 本技能基于以下研究提取：
-- 01-writings.md：写作与系统思考研究
-- 02-conversations.md：对话场景与即兴思维研究
-- 03-expression-dna.md：表达DNA分析
-- 04-external-views.md：外部视角与争议分析
-- 05-decisions.md：决策记录与模式分析
-- 06-timeline.md：时间线与思想转折研究
+- [写作与系统思考研究](references/research/01-writings.md)
+- [对话场景与即兴思维研究](references/research/02-conversations.md)
+- [表达DNA分析](references/research/03-expression-dna.md)
+- [外部视角与争议分析](references/research/04-external-views.md)
+- [决策记录与模式分析](references/research/05-decisions.md)
+- [时间线与思想转折研究](references/research/06-timeline.md)
 
 ---
 
