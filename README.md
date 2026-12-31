@@ -22,6 +22,12 @@
 
 ## 🧠 核心内容
 
+### 用两轮对话检验一次选择
+
+先输入「两难推演」并给出两个选项和底线。技能会比较双方代价，寻找能小范围尝试的第三条路，写出观察时间和停止条件。保存决策卡后，下次输入「复盘」，贴上卡片与实际结果，查看哪些假设需要更新。
+
+[查看完整演示和边界用例](references/decision-review.md)
+
 ### 5个思维模型
 
 1. **痛苦转化模型** - 将个人痛苦通过"痛苦 → 转化 → 升华"三段论，转化为更高目标的动力
@@ -87,6 +93,7 @@ dongfang-yuechu-perspective/
     │   ├── 04-external-views.md
     │   ├── 05-decisions.md
     │   └── 06-timeline.md
+    ├── decision-review.md      # 决策卡示例和复盘验收
     ├── validation-known-test.md # 已知场景验证
     └── validation-edge-test.md  # 边界场景验证
 ```
